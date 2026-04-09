@@ -1,0 +1,10 @@
+{
+  "fields": {
+    "Interview": "2026-04-09",
+    "Question": "Tell me about yourself and why this role is interesting to you.",
+    "Response": "I started in consulting, then moved into product strategy...",
+    "Feedback": "Strong structure and credibility. Tighten the close and quantify impact sooner.",
+    "Audience": "McKinsey"
+  },
+  "typecast": true
+}
